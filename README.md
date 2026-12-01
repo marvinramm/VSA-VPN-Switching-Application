@@ -17,6 +17,7 @@
 
 ## Contents
 
+- [Screenshots](#screenshots)
 - [Features](#features)
 - [Supported VPN apps](#supported-vpn-apps)
 - [Installation](#installation)
@@ -29,6 +30,25 @@
 - [License](#license)
 
 > 🌍 The app is available in **English, German, French, Spanish, Italian and Dutch** and follows your phone's system language. See [Languages](#languages).
+
+## Screenshots
+
+<table>
+  <tr>
+    <td align="center" width="25%"><img src="docs/screenshots/home.png" width="200" alt="VSA at home: automation enabled, Tailscale off"></td>
+    <td align="center" width="25%"><img src="docs/screenshots/away.png" width="200" alt="VSA away in dark mode: Tailscale starts after the delay"></td>
+    <td align="center" width="25%"><img src="docs/screenshots/setup.png" width="200" alt="VSA with WireGuard selected and the setup assistant"></td>
+    <td align="center" width="25%"><img src="docs/screenshots/notification.png" width="200" alt="VSA status notification: No Wi-Fi, Tailscale on"></td>
+  </tr>
+  <tr>
+    <td align="center"><b>At home</b><br>VPN off on your home Wi-Fi</td>
+    <td align="center"><b>Away</b><br>VPN starts after the delay</td>
+    <td align="center"><b>WireGuard &amp; setup</b><br>Assistant shows what's missing</td>
+    <td align="center"><b>Notification</b><br>Always shows what VSA is doing</td>
+  </tr>
+</table>
+
+<sub>Renderings of the app UI. Wi-Fi names are examples.</sub>
 
 ## Features
 
