@@ -12,4 +12,3 @@
 *.jks
 !signing/vsa-shared.keystore
 .kotlin/
-__pycache__/
