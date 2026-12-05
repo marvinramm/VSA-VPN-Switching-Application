@@ -1,0 +1,6 @@
+# Minimal PulseAudio setup: chiaki-ng plays into the "chiaki" sink,
+# Sunshine records its monitor and sends it to Moonlight.
+load-module module-native-protocol-unix auth-anonymous=1 socket=/tmp/pulse/native
+load-module module-null-sink sink_name=chiaki rate=48000 channels=2 sink_properties=device.description=PS5-Audio
+set-default-sink chiaki
+load-module module-always-sink

@@ -1,0 +1,23 @@
+# Alternative to the Unraid template, e.g. for the Compose Manager plugin.
+services:
+  ps5-moonlight-bridge:
+    image: ghcr.io/marvinramm/ps5-moonlight-bridge:latest
+    # build: .            # or build the image yourself
+    container_name: ps5-moonlight-bridge
+    network_mode: host
+    privileged: true
+    restart: unless-stopped
+    volumes:
+      - /mnt/user/appdata/ps5-moonlight-bridge:/config
+      - /dev/input:/dev/input
+    devices:
+      - /dev/uinput:/dev/uinput
+      # - /dev/dri:/dev/dri   # Intel/AMD GPU for hardware encoding
+    environment:
+      RESOLUTION: "1920x1080"
+      NOVNC_PORT: "6080"
+      SUNSHINE_USER: "admin"
+      SUNSHINE_PASS: "change-me"
+      PS5_HOST: ""          # e.g. 192.168.1.50
+      PS5_NICKNAME: ""      # e.g. PS5-123 (name shown in chiaki-ng)
+      SUNSHINE_ENCODER: ""  # empty = auto, or software / vaapi / nvenc
